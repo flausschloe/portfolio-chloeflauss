@@ -983,3 +983,13 @@ footer { background: var(--primary-dark); padding: 50px 30px; text-align: center
 @media (max-width: 380px) {
   .editorial-grid { grid-template-columns: 1fr; }
 }
+
+.modal-image-side {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0c0b09;
+}
+.modal-image-side img {
+  object-fit: contain;
+}
