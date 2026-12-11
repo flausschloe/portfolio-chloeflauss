@@ -12,7 +12,7 @@ const projectsData = [
     title: "Journée des droits des femmes",
     category: "Réseaux sociaux",
     mainCategory: "réseaux-sociaux",
-    image: "images/Femmes.jpg",
+    image: "images/Femmes.png",
     description:
       "Réalisée lors de mon alternance à l'État-Major de la Zone de Défense Est, cette vidéo a été produite à l'occasion de la Journée internationale des droits des femmes. Elle visait à mettre en lumière les femmes engagées au sein de l'armée, à valoriser la diversité de leurs parcours et à souligner leur rôle essentiel dans le fonctionnement de l'institution militaire.",
     meta: [
