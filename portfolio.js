@@ -93,8 +93,8 @@ const projectsData = [
     category: "Print & communication",
     mainCategory: "graphique",
     image: "images/FS-general-1.png",
-    description:
-      "Réalisés lors de mon stage de Master 1 à la Communauté de Communes d'Alsace Bossue, ces deux flyers au format A5 présentent le service France services de Sarre-Union. Le premier, général, met en avant l'accompagnement personnalisé, l'accès à tous les services publics et les conseils gratuits sans rendez-vous, avec les coordonnées et horaires d'ouverture. Le second présente le planning des permanences de Sarre-Union et des partenaires du territoire, ainsi que la Maison de l'Habitat de l'Alsace Bossue. J'ai assuré la conception graphique et la mise en page de ces supports, en respectant la charte graphique France services, afin de rendre l'information claire et accessible à tous les habitants.",
+       description:
+      "Réalisés lors de mon stage de Master 1 à la Communauté de Communes d'Alsace Bossue, ces deux flyers A5 présentent le service France services de Sarre-Union : l'un, général, détaille l'offre d'accompagnement, les coordonnées et les horaires ; l'autre présente le planning des permanences et la Maison de l'Habitat. J'ai assuré la conception graphique et la mise en page, dans le respect de la charte France services.",
     meta: [
       { label: "Année", value: "2025" },
       { label: "Client", value: "CC Alsace Bossue – France services" },
@@ -103,7 +103,7 @@ const projectsData = [
     ],
     tags: ["Création graphique", "Print", "Mise en page", "Service public"],
     gallery: [
-      { image: "images/FS-general-1.png", link: "images/flyer_A5_général.pdf" },
+      { image: "images/FS-general-1.png", link: "images/flyer_A5_general.pdf" },
       { image: "images/FS-permanences-1.png", link: "images/flyer_A5_permanences.pdf" }
     ]
   },
